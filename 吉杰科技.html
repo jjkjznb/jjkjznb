@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>吉杰求打压 - 个人主页</title>
+    <style>
+        /* 基础样式：背景图完整显示 + 简洁风格 */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", Arial, sans-serif; }
+        body { 
+            color: #333; 
+            /* 背景图完整显示设置 */
+            background-image: url('https://i.imgs.ovh/2025/10/08/7DsHGa.jpeg');
+            background-size: contain;
+            background-position: center top;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: #f0f2f5;
+            line-height: 1.6; 
+            min-height: 100vh;
+            padding-top: 20px;
+        }
+        a { text-decoration: none; transition: color 0.3s; }
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; }
+        .section { padding: 40px 0; }
+        .section-title { font-size: 32px; color: #2c3e50; text-align: center; margin-bottom: 30px; font-weight: 700; }
+
+        /* 英雄区：视觉焦点（适配背景） */
+        .hero { 
+            color: #2c3e50; 
+            padding: 60px 20px; 
+            text-align: center; 
+            background-color: rgba(255, 255, 255, 0.9);
+            max-width: 900px;
+            margin: 0 auto 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+        .hero h1 { font-size: 42px; margin-bottom: 15px; font-weight: 700; }
+        .hero p { font-size: 18px; max-width: 700px; margin: 0 auto; color: #555; }
+
+        /* 核心链接区：功能模块 */
+        .links-section { background-color: rgba(255, 255, 255, 0.95); border-radius: 12px; padding: 30px 20px; margin: 0 20px 30px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); }
+        .links-container { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; max-width: 800px; margin: 0 auto; }
+        .link-card { 
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%); 
+            color: #fff; 
+            padding: 35px 15px; 
+            border-radius: 12px; 
+            text-align: center; 
+            box-shadow: 0 5px 15px rgba(52,152,219,0.2); 
+            transition: transform 0.3s; 
+        }
+        .link-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(52,152,219,0.3); }
+        .link-card h3 { font-size: 20px; margin-bottom: 12px; font-weight: 600; }
+
+        /* 联系信息区：必备模块 */
+        .contact-section { background-color: rgba(255, 255, 255, 0.95); border-radius: 12px; padding: 30px 20px; margin: 0 20px 30px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); }
+        .contact-container { max-width: 600px; margin: 0 auto; padding: 10px; }
+        .contact-item { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; font-size: 18px; }
+        .contact-item i { font-size: 24px; color: #3498db; width: 30px; text-align: center; }
+        .contact-item a { color: #2c3e50; }
+        .contact-item a:hover { color: #3498db; }
+
+        /* 关于我：补充模块 */
+        .about-container { max-width: 800px; margin: 0 auto; background-color: rgba(255, 255, 255, 0.95); padding: 35px; border-radius: 12px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); margin: 0 20px 30px; }
+
+        /* 底部：信任背书 */
+        footer { 
+            background-color: rgba(44, 62, 80, 0.95); 
+            color: #fff; 
+            padding: 40px 0 15px; 
+            margin: 0 20px;
+            border-radius: 12px;
+        }
+        .footer-content { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 25px; margin-bottom: 25px; padding: 0 20px; }
+        .footer-logo { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+        .footer-text { max-width: 400px; opacity: 0.8; font-size: 14px; }
+        .footer-links h4 { font-size: 16px; margin-bottom: 12px; font-weight: 600; }
+        .footer-links ul { list-style: none; }
+        .footer-links li { margin-bottom: 8px; font-size: 14px; }
+        .footer-links a { color: #bdc3c7; }
+        .footer-links a:hover { color: #3498db; }
+        .copyright { text-align: center; padding-top: 15px; border-top: 1px solid #34495e; opacity: 0.8; font-size: 14px; }
+
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 34px; }
+            .links-container { grid-template-columns: 1fr; }
+            .footer-content { flex-direction: column; padding: 0 30px; }
+        }
+    </style>
+    <!-- 引入图标库 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <!-- 英雄区：视觉焦点（无导航栏，直接展示核心标题） -->
+    <section class="hero">
+        <h1>吉杰求打压</h1>
+        <p>和平Q区玩家（ID：特朗瀑）| 不朽星钻IV | 期待实力对抗</p>
+    </section>
+
+    <!-- 核心链接区：QQ跳转入口 -->
+    <section id="links" class="section links-section">
+        <div class="container">
+            <h2 class="section-title">核心入口</h2>
+            <div class="links-container">
+                <!-- 跳转QQ链接1 -->
+                <a href="https://wpa.qq.com/msgrd?v=3&uin=2934569005&site=qq&menu=yes" class="link-card" target="_blank">
+                    <h3>和平Q区特朗瀑求打压</h3>
+                    <p>点击直达QQ，开启实力对抗</p>
+                </a>
+                <!-- 跳转QQ链接2 -->
+                <a href="https://wpa.qq.com/msgrd?v=3&uin=2934569005&site=qq&menu=yes" class="link-card" target="_blank">
+                    <h3>直接打飞你老母</h3>
+                    <p>点击直达QQ，快速发起沟通</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系信息区：QQ+邮箱 -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">联系信息</h2>
+            <div class="contact-container">
+                <div class="contact-item">
+                    <<<i class="fa fa-qq"></</</i>
+                    <div>
+                        <span>QQ：</span>
+                        <a href="https://wpa.qq.com/msgrd?v=3&uin=2934569005&site=qq&menu=yes" target="_blank">2934569005</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <<<i class="fa fa-envelope"></</</i>
+                    <div>
+                        <span>邮箱：</span>
+                        <a href="mailto:jijiennb@outlook.com">jijiennb@outlook.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我：个人游戏信息 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-container">
+                <p style="font-size: 16px; line-height: 1.8; color: #555;">
+                    大家好，我是吉杰，和平精英Q区玩家，游戏ID“特朗瀑”（编号：4621105454）。当前经典段位不朽星钻IV，历史最高曾达超级王牌，拥有4次王牌印记，擅长团队协作与战术对抗。
+                </p>
+                <p style="font-size: 16px; line-height: 1.8; color: #555; margin-top: 15px;">
+                    “求打压”是希望通过与强手切磋提升实力，也期待结识更多同好。若你也在Q区，想组队开黑或1v1对抗，可通过QQ或邮箱联系我，看到消息会第一时间回复！
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部：补充信息 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">吉杰求打压</div>
+                    <p class="footer-text">和平Q区玩家（ID：特朗瀑），以游戏会友，专注实力提升与趣味互动。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速跳转</h4>
+                    <ul>
+                        <li><a href="#links">核心入口</a></li>
+                        <li><a href="#contact">联系信息</a></li>
+                        <li><a href="#about">关于我</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>联系渠道</h4>
+                    <ul>
+                        <li><a href="https://wpa.qq.com/msgrd?v=3&uin=2934569005&site=qq&menu=yes" target="_blank"><<<i class="fa fa-qq" style="margin-right: 8px;"></</</i>QQ沟通</a></li>
+                        <li><a href="mailto:jijiennb@outlook.com"><<<i class="fa fa-envelope" style="margin-right: 8px;"></</</i>邮箱联系</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2024 吉杰求打压 个人主页 | 本页面仅用于个人游戏交流
+            </div>
+        </div>
+    </footer>
+
+    <!-- 平滑滚动：保留便捷跳转体验 -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
